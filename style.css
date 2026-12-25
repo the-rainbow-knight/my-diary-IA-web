@@ -1,0 +1,22 @@
+:root {
+    /* Couleurs de marque */
+    --background-color: #FFFAFD;
+    --text-color: #35263F;
+    --primary-color: #8B4CC4;
+    --secondary-color: #B99AEF;
+    --accent-color: #EFAACB;
+    --card-color: #F4EAF8;
+    --paper-color: #FFF8ED;
+    --primary-font: Poppins, sans-serif;
+    --secondary-font: system-ui;
+}
+
+body {
+    background: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--primary-font);
+}
+
+h1, h2 {
+    font-family: var(--primary-font);
+}
