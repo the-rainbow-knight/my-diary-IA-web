@@ -1,5 +1,4 @@
 :root {
-    /* Couleurs de marque */
     --background-color: #FFFAFD;
     --text-color: #35263F;
     --primary-color: #8B4CC4;
@@ -17,6 +16,67 @@ body {
     font-family: var(--primary-font);
 }
 
+main {
+    margin: 100px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--card-color);
+    padding: 50px;
+    border-radius: 20px;
+    max-width: 400px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
 h1, h2 {
     font-family: var(--primary-font);
+}
+
+.logo {
+    height: auto;
+    border-radius: 20px;
+}
+
+form {
+    width : 100%;
+}
+
+input {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    border: 1px solid var(--secondary-color);
+    border-radius: 10px;
+    background: var(--paper-color);
+    box-sizing: border-box;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+input:focus{
+    border-color: var(--primary-color);
+}
+
+button {
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: var(--paper-color);
+    border: none;
+    margin: auto;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn {
+    color: var(--primary-color);
+    text-decoration: none;
+    border: 1px solid var(--primary-color);
+    padding: 10px 20px;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
 }
